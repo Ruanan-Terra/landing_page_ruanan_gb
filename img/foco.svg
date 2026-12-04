@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="40 40 520 335" width="520" height="335" role="img" aria-labelledby="t">
+  <title id="t">Pessoa estudando no notebook, no centro de ícones de IA, ideias e aprendizado</title>
+  <defs>
+    <filter id="sombra" x="-30%" y="-30%" width="160%" height="170%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="7"/>
+      <feOffset dy="6" result="d"/>
+      <feFlood flood-color="#4C1D95" flood-opacity="0.16"/>
+      <feComposite in2="d" operator="in"/>
+      <feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <clipPath id="recorte"><circle r="69"/></clipPath>
+    <path id="brilho" d="M0,-18 C2,-5 5,-2 18,0 C5,2 2,5 0,18 C-2,5 -5,2 -18,0 C-5,-2 -2,-5 0,-18 Z"/>
+  </defs>
+  <path d="M120,90 C190,30 330,40 420,70 C510,100 560,170 540,250 C520,330 430,370 320,365 C210,360 110,340 70,270 C35,205 60,140 120,90 Z" fill="#EDE9FE"/>
+  <circle cx="300" cy="190" r="104" fill="#DDD6FE"/>
+  <ellipse cx="300" cy="200" rx="190" ry="100" fill="none" stroke="#A78BFA" stroke-width="2" stroke-dasharray="6 9"/>
+
+  <!-- pessoa -->
+  <circle cx="300" cy="98" r="13" fill="#4B2E1E"/>
+  <rect x="289" y="160" width="22" height="44" rx="8" fill="#E0A97E"/>
+  <path d="M240,340 V250 C240,218 262,200 300,200 C338,200 360,218 360,250 V340 Z" fill="#7C3AED"/>
+  <path d="M287,201 L300,219 L313,201 Z" fill="#E0A97E"/>
+  <circle cx="300" cy="138" r="30" fill="#F2C6A0"/>
+  <path d="M270,141 C267,112 284,104 301,104 C320,104 334,116 331,140 C323,126 310,121 296,122 C284,123 275,130 270,141 Z" fill="#4B2E1E"/>
+
+  <!-- notebook e mesa -->
+  <rect x="236" y="256" width="128" height="82" rx="8" fill="#1E1B4B"/>
+  <use href="#brilho" transform="translate(300 297) scale(0.6)" fill="#A78BFA"/>
+  <rect x="222" y="334" width="156" height="8" rx="4" fill="#312E81"/>
+  <rect x="140" y="342" width="320" height="12" rx="6" fill="#C4B5FD"/>
+
+  <!-- planta -->
+  <ellipse cx="184" cy="302" rx="7" ry="16" fill="#22C55E" transform="rotate(-25 184 302)"/>
+  <ellipse cx="197" cy="301" rx="7" ry="16" fill="#4ADE80" transform="rotate(22 197 301)"/>
+  <ellipse cx="190" cy="296" rx="6" ry="18" fill="#16A34A"/>
+  <path d="M176,316 H204 L200,342 H180 Z" fill="#0D9488"/>
+
+  <!-- caneca -->
+  <path d="M404,310 C400,304 408,300 404,294 M414,310 C410,304 418,300 414,294" stroke="#A78BFA" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+  <path d="M422,324 C432,324 432,336 422,336" stroke="#F97316" stroke-width="4" fill="none"/>
+  <rect x="398" y="318" width="24" height="24" rx="5" fill="#F97316"/>
+
+  <!-- ícones em órbita -->
+  <g filter="url(#sombra)">
+    <circle cx="144" cy="143" r="30" fill="#FFFFFF"/>
+    <circle cx="456" cy="143" r="30" fill="#FFFFFF"/>
+    <circle cx="128" cy="242" r="30" fill="#FFFFFF"/>
+    <circle cx="472" cy="242" r="30" fill="#FFFFFF"/>
+  </g>
+  <rect x="130" y="132" width="28" height="20" rx="6" fill="#14B8A6"/>
+  <path d="M135,150 L133,158 L142,151 Z" fill="#14B8A6"/>
+  <circle cx="137" cy="142" r="2.2" fill="#FFFFFF"/><circle cx="144" cy="142" r="2.2" fill="#FFFFFF"/><circle cx="151" cy="142" r="2.2" fill="#FFFFFF"/>
+
+  <path d="M456,120 V123 M443,127 L446,129 M469,127 L466,129" stroke="#FACC15" stroke-width="2.5" stroke-linecap="round"/>
+  <circle cx="456" cy="138" r="10" fill="#FACC15"/>
+  <rect x="451" y="146" width="10" height="8" rx="2" fill="#64748B"/>
+
+  <path d="M116,243 V251 C116,257 140,257 140,251 V243 L128,248 Z" fill="#312E81"/>
+  <path d="M128,231 L148,239 L128,247 L108,239 Z" fill="#1E1B4B"/>
+  <line x1="148" y1="239" x2="148" y2="250" stroke="#F97316" stroke-width="2"/>
+  <circle cx="148" cy="252" r="2.5" fill="#F97316"/>
+
+  <use href="#brilho" transform="translate(470 244) scale(0.75)" fill="#7C3AED"/>
+  <use href="#brilho" transform="translate(485 228) scale(0.3)" fill="#A78BFA"/>
+
+  <!-- brilhos -->
+  <use href="#brilho" transform="translate(225 82) scale(0.45)" fill="#FACC15"/>
+  <use href="#brilho" transform="translate(390 70) scale(0.55)" fill="#14B8A6"/>
+  <use href="#brilho" transform="translate(545 178) scale(0.35)" fill="#A78BFA"/>
+  <use href="#brilho" transform="translate(60 190) scale(0.35)" fill="#F97316"/>
+</svg>

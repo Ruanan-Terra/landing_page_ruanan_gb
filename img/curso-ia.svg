@@ -1,0 +1,139 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="30 40 565 530" width="565" height="530" role="img" aria-labelledby="t">
+  <title id="t">Assistente de IA amigável cumprimentando uma pessoa e cuidando de e-mails, planilhas, relatórios e agenda</title>
+  <style>
+    text { font-family: "Segoe UI", system-ui, -apple-system, Roboto, "Helvetica Neue", Arial, sans-serif; font-weight: 700; fill: #1E1B4B; }
+  </style>
+  <defs>
+    <filter id="sombra" x="-30%" y="-30%" width="160%" height="170%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="8"/>
+      <feOffset dy="7" result="d"/>
+      <feFlood flood-color="#4C1D95" flood-opacity="0.16"/>
+      <feComposite in2="d" operator="in"/>
+      <feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <path id="brilho" d="M0,-18 C2,-5 5,-2 18,0 C5,2 2,5 0,18 C-2,5 -5,2 -18,0 C-5,-2 -2,-5 0,-18 Z"/>
+    <path id="check" d="M-4.5,0 l3,3 l6,-6.5" stroke="#FFFFFF" stroke-width="2.3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  </defs>
+
+  <!-- Fundo -->
+  <path d="M110,120 C200,40 380,30 480,80 C570,125 590,230 565,330 C540,440 470,540 340,560 C210,580 80,530 50,420 C20,310 30,190 110,120 Z" fill="#EDE9FE"/>
+  <circle cx="335" cy="265" r="150" fill="#DDD6FE" opacity="0.8"/>
+
+  <!-- Sombras no chão -->
+  <ellipse cx="335" cy="525" rx="72" ry="10" fill="#1E1B4B" opacity="0.08"/>
+  <ellipse cx="150" cy="536" rx="52" ry="7" fill="#1E1B4B" opacity="0.10"/>
+
+  <!-- ===== Robô assistente ===== -->
+  <!-- braços -->
+  <line x1="290" y1="338" x2="240" y2="301" stroke="#DDD6FE" stroke-width="28" stroke-linecap="round"/>
+  <line x1="290" y1="338" x2="240" y2="301" stroke="#FFFFFF" stroke-width="22" stroke-linecap="round"/>
+  <line x1="382" y1="336" x2="436" y2="282" stroke="#DDD6FE" stroke-width="28" stroke-linecap="round"/>
+  <line x1="382" y1="336" x2="436" y2="282" stroke="#FFFFFF" stroke-width="22" stroke-linecap="round"/>
+  <circle cx="234" cy="296" r="15" fill="#A78BFA"/>
+  <circle cx="442" cy="276" r="15" fill="#A78BFA"/>
+
+  <!-- brilho de flutuação -->
+  <ellipse cx="335" cy="447" rx="28" ry="9" fill="#C4B5FD" opacity="0.7"/>
+  <ellipse cx="335" cy="447" rx="15" ry="5" fill="#A78BFA" opacity="0.8"/>
+
+  <!-- corpo -->
+  <g filter="url(#sombra)">
+    <rect x="280" y="300" width="110" height="135" rx="50" fill="#FFFFFF" stroke="#DDD6FE" stroke-width="3"/>
+  </g>
+  <circle cx="335" cy="360" r="23" fill="#EDE9FE"/>
+  <use href="#brilho" transform="translate(335 360) scale(0.8)" fill="#7C3AED"/>
+
+  <!-- pescoço, antena e orelhas -->
+  <rect x="318" y="280" width="34" height="28" rx="8" fill="#C4B5FD"/>
+  <line x1="335" y1="172" x2="335" y2="140" stroke="#A78BFA" stroke-width="4" stroke-linecap="round"/>
+  <use href="#brilho" transform="translate(335 128) scale(0.75)" fill="#F97316"/>
+  <rect x="243" y="212" width="18" height="38" rx="9" fill="#A78BFA"/>
+  <rect x="409" y="212" width="18" height="38" rx="9" fill="#A78BFA"/>
+
+  <!-- cabeça -->
+  <g filter="url(#sombra)">
+    <rect x="255" y="170" width="160" height="120" rx="40" fill="#FFFFFF" stroke="#DDD6FE" stroke-width="3"/>
+  </g>
+  <rect x="275" y="190" width="120" height="80" rx="26" fill="#1E1B4B"/>
+  <rect x="303" y="212" width="16" height="24" rx="8" fill="#5EEAD4"/>
+  <rect x="351" y="212" width="16" height="24" rx="8" fill="#5EEAD4"/>
+  <path d="M318,249 Q335,262 352,249" stroke="#5EEAD4" stroke-width="4" fill="none" stroke-linecap="round"/>
+
+  <!-- ===== Pessoa ===== -->
+  <line x1="124" y1="346" x2="113" y2="408" stroke="#14B8A6" stroke-width="16" stroke-linecap="round"/>
+  <circle cx="112" cy="415" r="8.5" fill="#F2C6A0"/>
+  <line x1="174" y1="346" x2="205" y2="304" stroke="#14B8A6" stroke-width="16" stroke-linecap="round"/>
+  <circle cx="210" cy="298" r="9.5" fill="#F2C6A0"/>
+
+  <rect x="124" y="410" width="24" height="116" rx="11" fill="#1E1B4B"/>
+  <rect x="152" y="410" width="24" height="116" rx="11" fill="#1E1B4B"/>
+  <rect x="114" y="520" width="36" height="15" rx="7.5" fill="#F97316"/>
+  <rect x="150" y="520" width="36" height="15" rx="7.5" fill="#F97316"/>
+
+  <rect x="143" y="312" width="14" height="22" rx="5" fill="#E0A97E"/>
+  <path d="M118,424 V352 C118,338 130,328 146,328 H154 C170,328 182,338 182,352 V424 Z" fill="#14B8A6"/>
+  <path d="M143,329 L150,341 L157,329 Z" fill="#E0A97E"/>
+  <circle cx="126.5" cy="299" r="5.5" fill="#E0A97E"/>
+  <circle cx="173.5" cy="299" r="5.5" fill="#E0A97E"/>
+  <circle cx="150" cy="296" r="24" fill="#F2C6A0"/>
+  <path d="M126,296 C123,270 139,261 152,261 C169,261 179,274 175,294 C168,282 156,279 146,280 C136,281 129,288 126,296 Z" fill="#1E1B4B"/>
+
+  <!-- "toca aqui" -->
+  <path d="M222,280 V270 M209,283 L203,275 M235,283 L241,275" stroke="#FACC15" stroke-width="3" stroke-linecap="round"/>
+
+  <!-- ===== Cartões de tarefas ===== -->
+  <g filter="url(#sombra)">
+    <rect x="40" y="70" width="160" height="54" rx="15" fill="#FFFFFF"/>
+    <rect x="410" y="56" width="160" height="54" rx="15" fill="#FFFFFF"/>
+    <rect x="420" y="352" width="160" height="54" rx="15" fill="#FFFFFF"/>
+    <rect x="400" y="438" width="160" height="54" rx="15" fill="#FFFFFF"/>
+  </g>
+
+  <!-- E-mails -->
+  <rect x="52" y="80" width="34" height="34" rx="10" fill="#CCFBF1"/>
+  <rect x="58" y="89" width="22" height="16" rx="3" fill="#14B8A6"/>
+  <path d="M59,91 L69,98 L79,91" stroke="#FFFFFF" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="96" y="103" font-size="15">E-mails</text>
+
+  <!-- Planilhas -->
+  <rect x="422" y="66" width="34" height="34" rx="10" fill="#DCFCE7"/>
+  <rect x="429" y="73" width="20" height="20" rx="3" fill="#22C55E"/>
+  <path d="M436,73 V93 M442,73 V93 M429,80 H449 M429,86 H449" stroke="#FFFFFF" stroke-width="1.8"/>
+  <text x="466" y="89" font-size="15">Planilhas</text>
+
+  <!-- Relatórios -->
+  <rect x="432" y="362" width="34" height="34" rx="10" fill="#EDE9FE"/>
+  <rect x="441" y="368" width="16" height="22" rx="3" fill="#7C3AED"/>
+  <path d="M444,374 H454 M444,379 H454 M444,384 H450" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round"/>
+  <text x="476" y="385" font-size="15">Relatórios</text>
+
+  <!-- Agenda -->
+  <rect x="412" y="448" width="34" height="34" rx="10" fill="#FFEDD5"/>
+  <rect x="419" y="456" width="20" height="18" rx="3" fill="#F97316"/>
+  <rect x="419" y="456" width="20" height="5" rx="2" fill="#EA580C"/>
+  <path d="M424,453 V458 M434,453 V458" stroke="#EA580C" stroke-width="2.5" stroke-linecap="round"/>
+  <g fill="#FFFFFF">
+    <circle cx="424" cy="466" r="1.6"/><circle cx="429" cy="466" r="1.6"/><circle cx="434" cy="466" r="1.6"/>
+    <circle cx="424" cy="470.5" r="1.6"/><circle cx="429" cy="470.5" r="1.6"/>
+  </g>
+  <text x="456" y="471" font-size="15">Agenda</text>
+
+  <!-- selos de concluído -->
+  <g fill="#14B8A6" stroke="#FFFFFF" stroke-width="3">
+    <circle cx="196" cy="74" r="11"/>
+    <circle cx="566" cy="60" r="11"/>
+    <circle cx="576" cy="356" r="11"/>
+    <circle cx="556" cy="442" r="11"/>
+  </g>
+  <use href="#check" transform="translate(196 74)"/>
+  <use href="#check" transform="translate(566 60)"/>
+  <use href="#check" transform="translate(576 356)"/>
+  <use href="#check" transform="translate(556 442)"/>
+
+  <!-- brilhos -->
+  <use href="#brilho" transform="translate(245 92) scale(0.5)" fill="#FACC15"/>
+  <use href="#brilho" transform="translate(548 210) scale(0.4)" fill="#7C3AED"/>
+  <use href="#brilho" transform="translate(62 240) scale(0.42)" fill="#14B8A6"/>
+  <use href="#brilho" transform="translate(470 545) scale(0.42)" fill="#F97316"/>
+  <use href="#brilho" transform="translate(62 470) scale(0.32)" fill="#A78BFA"/>
+</svg>

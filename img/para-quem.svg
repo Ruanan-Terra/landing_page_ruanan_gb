@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="40 40 520 335" width="520" height="335" role="img" aria-labelledby="t">
+  <title id="t">Três pessoas de áreas diferentes: escritório e dados, criatividade e vendas</title>
+  <defs>
+    <filter id="sombra" x="-30%" y="-30%" width="160%" height="170%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="7"/>
+      <feOffset dy="6" result="d"/>
+      <feFlood flood-color="#4C1D95" flood-opacity="0.16"/>
+      <feComposite in2="d" operator="in"/>
+      <feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <clipPath id="recorte"><circle r="69"/></clipPath>
+    <path id="brilho" d="M0,-18 C2,-5 5,-2 18,0 C5,2 2,5 0,18 C-2,5 -5,2 -18,0 C-5,-2 -2,-5 0,-18 Z"/>
+  </defs>
+  <path d="M120,90 C190,30 330,40 420,70 C510,100 560,170 540,250 C520,330 430,370 320,365 C210,360 110,340 70,270 C35,205 60,140 120,90 Z" fill="#EDE9FE"/>
+  <ellipse cx="300" cy="205" rx="255" ry="125" fill="none" stroke="#A78BFA" stroke-width="2" stroke-dasharray="6 9"/>
+
+  <!-- pessoa 1 -->
+  <g transform="translate(140 200)">
+    <circle r="72" fill="#CCFBF1" stroke="#FFFFFF" stroke-width="6"/>
+    <g clip-path="url(#recorte)">
+      <circle cx="0" cy="-32" r="30" fill="#1E1B4B"/>
+      <rect x="-9" y="-8" width="18" height="28" rx="6" fill="#6B4226"/>
+      <path d="M-50,90 V45 C-50,25 -30,14 0,14 C30,14 50,25 50,45 V90 Z" fill="#14B8A6"/>
+      <path d="M-11,15 L0,30 L11,15 Z" fill="#6B4226"/>
+      <circle cx="0" cy="-20" r="24" fill="#8D5524"/>
+      <path d="M-24,-22 C-22,-46 22,-46 24,-22 C14,-32 -14,-32 -24,-22 Z" fill="#1E1B4B"/>
+    </g>
+  </g>
+
+  <!-- pessoa 2 -->
+  <g transform="translate(300 175) scale(1.14)">
+    <circle r="72" fill="#DDD6FE" stroke="#FFFFFF" stroke-width="5.3"/>
+    <g clip-path="url(#recorte)">
+      <path d="M-29,-20 C-31,-54 31,-54 29,-20 L31,22 H-31 Z" fill="#4B2E1E"/>
+      <rect x="-9" y="-8" width="18" height="28" rx="6" fill="#E0A97E"/>
+      <path d="M-50,90 V45 C-50,25 -30,14 0,14 C30,14 50,25 50,45 V90 Z" fill="#7C3AED"/>
+      <path d="M-11,15 L0,30 L11,15 Z" fill="#E0A97E"/>
+      <circle cx="0" cy="-20" r="24" fill="#F2C6A0"/>
+      <path d="M-25,-20 C-23,-48 22,-50 26,-18 C12,-34 -8,-36 -25,-20 Z" fill="#4B2E1E"/>
+    </g>
+  </g>
+
+  <!-- pessoa 3 -->
+  <g transform="translate(460 200)">
+    <circle r="72" fill="#FFEDD5" stroke="#FFFFFF" stroke-width="6"/>
+    <g clip-path="url(#recorte)">
+      <rect x="-9" y="-8" width="18" height="28" rx="6" fill="#A86B32"/>
+      <path d="M-50,90 V45 C-50,25 -30,14 0,14 C30,14 50,25 50,45 V90 Z" fill="#F97316"/>
+      <path d="M-11,15 L0,30 L11,15 Z" fill="#A86B32"/>
+      <circle cx="0" cy="-20" r="24" fill="#C68642"/>
+      <path d="M-25,-18 C-27,-44 -6,-50 8,-48 C22,-46 28,-34 25,-18 C20,-28 8,-33 -6,-32 C-16,-31 -22,-25 -25,-18 Z" fill="#1E1B4B"/>
+      <circle cx="-9" cy="-15" r="7" fill="#FFFFFF" fill-opacity="0.35" stroke="#1E1B4B" stroke-width="2.5"/>
+      <circle cx="9" cy="-15" r="7" fill="#FFFFFF" fill-opacity="0.35" stroke="#1E1B4B" stroke-width="2.5"/>
+      <line x1="-2" y1="-15" x2="2" y2="-15" stroke="#1E1B4B" stroke-width="2.5"/>
+    </g>
+  </g>
+
+  <!-- selos de área -->
+  <g filter="url(#sombra)">
+    <circle cx="191" cy="251" r="22" fill="#FFFFFF"/>
+    <circle cx="358" cy="233" r="22" fill="#FFFFFF"/>
+    <circle cx="511" cy="251" r="22" fill="#FFFFFF"/>
+  </g>
+  <rect x="180" y="252" width="6" height="9" rx="1.5" fill="#14B8A6"/>
+  <rect x="188" y="246" width="6" height="15" rx="1.5" fill="#14B8A6"/>
+  <rect x="196" y="241" width="6" height="20" rx="1.5" fill="#14B8A6"/>
+
+  <path d="M346,233 C346,223 354,220 361,221 C368,222 371,228 370,234 C369,239 363,237 361,240 C359,244 355,246 352,245 C348,243 346,239 346,233 Z" fill="#7C3AED"/>
+  <circle cx="352" cy="229" r="2.3" fill="#FACC15"/>
+  <circle cx="359" cy="226" r="2.3" fill="#F97316"/>
+  <circle cx="365" cy="231" r="2.3" fill="#FFFFFF"/>
+  <circle cx="352" cy="237" r="2.3" fill="#5EEAD4"/>
+
+  <path d="M506,246 V243 C506,236 516,236 516,243 V246" stroke="#F97316" stroke-width="2.5" fill="none"/>
+  <rect x="501" y="246" width="20" height="16" rx="3" fill="#F97316"/>
+
+  <!-- brilhos -->
+  <use href="#brilho" transform="translate(300 62) scale(0.5)" fill="#FACC15"/>
+  <use href="#brilho" transform="translate(62 112) scale(0.4)" fill="#14B8A6"/>
+  <use href="#brilho" transform="translate(545 112) scale(0.45)" fill="#F97316"/>
+  <use href="#brilho" transform="translate(300 322) scale(0.45)" fill="#7C3AED"/>
+</svg>

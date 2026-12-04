@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Curso prático de Inteligência Artificial para não programadores, com foco em produtividade e ferramentas do dia a dia.">
+    <title>IA no Trabalho | Curso de IA para não programadores</title>
+    <link rel="icon" type="image/svg+xml" href="img/favicon.svg">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <a href="#conteudo-principal" class="skip-link visually-hidden">Ir para o conteúdo principal</a>
+
+    <header class="cabecalho">
+        <span class="logo">IA no Trabalho</span>
+        <nav class="menu" aria-label="Principal">
+            <a href="#beneficios">Benefícios</a>
+            <a href="#clientes">Clientes</a>
+            <a href="#inscricao">Inscrição</a>
+        </nav>
+    </header>
+
+    <main id="conteudo-principal" tabindex="-1">
+        <section class="topo" aria-labelledby="titulo-principal">
+            <div class="topo-texto">
+                <h1 id="titulo-principal">Curso de IA para não programadores</h1>
+                <p class="topo-subtitulo">Com foco em usabilidade e aumento de eficiência no dia a dia</p>
+                <p>A inteligência artificial já faz parte da rotina de trabalho, mas a maioria dos cursos fala a língua
+                    de quem programa. Aqui é diferente: você aprende a usar ferramentas de IA de forma prática, sem
+                    escrever uma linha de código, e aplica tudo nas tarefas que já fazem parte do seu dia.</p>
+                <p>Ao final do curso, você vai saber escrever bons pedidos para a IA, automatizar tarefas repetitivas e
+                    ganhar tempo para o que realmente importa no seu trabalho.</p>
+                <ul>
+                    <li>Aulas curtas e práticas, pensadas para quem está começando do zero</li>
+                    <li>Exemplos reais com e-mails, planilhas, relatórios e organização da agenda</li>
+                    <li>Plataforma com pomodoro e plano de estudos feito para a sua rotina</li>
+                </ul>
+            </div>
+            <div class="topo-imagem">
+                <img src="img/topo.svg"
+                    width="640"
+                    height="520"
+                    fetchpriority="high"
+                    alt="Pessoa apontando para uma lâmpada com o símbolo de IA, cercada por ícones de tarefas do dia a dia">
+            </div>
+        </section>
+
+        <section class="secao-beneficios" id="beneficios" aria-labelledby="titulo-beneficios">
+            <h2 id="titulo-beneficios" class="visually-hidden">Benefícios do curso</h2>
+            <div class="container-colunas">
+                <article class="coluna">
+                    <img src="img/foco.svg" width="520" height="335" loading="lazy" alt="Pessoa estudando no notebook cercada por ícones de IA e aprendizado">
+                    <h3>Você no foco do aprendizado e na fronteira da tecnologia atual!</h3>
+                    <p>Na nossa formação vamos fugir do excesso de complexidade e focar no que realmente importa para não
+                        programadores, de forma simples e didática, sempre focando na maior acessibilidade e prática
+                        disponível no mercado.</p>
+                </article>
+
+                <article class="coluna">
+                    <h3>Para quem é esse curso?</h3>
+                    <p>Todo o conteúdo foi pensado para ensinar os fundamentos desde o <strong>ZERO</strong>, de forma que o
+                        curso se adeque facilmente para pessoas com diferentes níveis de experiência e de diferentes áreas
+                        de atuação.</p>
+                    <img src="img/para-quem.svg" width="520" height="335" loading="lazy" alt="Três pessoas de áreas diferentes: dados, criatividade e vendas">
+                </article>
+
+                <article class="coluna">
+                    <img src="img/por-que.svg" width="520" height="335" loading="lazy" alt="Ferramentas de estudo: calendário, timer pomodoro e lista de tarefas">
+                    <h3>Por que o nosso curso?</h3>
+                    <p>Além do conteúdo de qualidade, possuímos uma plataforma centrada no aluno, o local de estudos da
+                        plataforma é um ambiente onde existem diversas ferramentas que auxiliam o aluno em sua jornada,
+                        desde temporizadores pomodoro, agendamento e criação de planos de estudos pensados de forma
+                        personalizada para a sua realidade.</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="secao-clientes" id="clientes" aria-labelledby="titulo-clientes">
+            <div class="clientes-cabecalho">
+                <h2 id="titulo-clientes">Quem já confia em nós</h2>
+                <p>Profissionais e equipes que já aplicam IA na rotina com mais produtividade.</p>
+            </div>
+            <div id="clientes-conteudo" class="clientes-conteudo" aria-live="polite">
+                <div class="clientes-estado" id="clientes-loading">
+                    <progress aria-label="Buscando clientes" class="loading-spinner"></progress>
+                    <p>Buscando clientes...</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="container-grid" id="inscricao" aria-labelledby="titulo-inscricao">
+            <div class="coluna">
+                <form id="form-inscricao" class="formulario" action="#" method="post" aria-labelledby="titulo-inscricao">
+                    <h2 id="titulo-inscricao">Garanta sua vaga</h2>
+
+                    <div id="form-status" class="form-status" role="status" aria-live="polite" hidden></div>
+
+                    <div class="campo">
+                        <label for="nome">Nome completo</label>
+                        <input type="text" id="nome" name="nome" placeholder="Ex.: Maria da Silva" autocomplete="name" required>
+                    </div>
+                    <div class="campo">
+                        <label for="email">E-mail</label>
+                        <input type="email" id="email" name="email" placeholder="voce@exemplo.com" autocomplete="email" inputmode="email" autocorrect="off" autocapitalize="none" spellcheck="false" required>
+                    </div>
+                    <div class="campo">
+                        <label for="telefone">WhatsApp <span class="opcional">(opcional)</span></label>
+                        <input type="tel" id="telefone" name="telefone" placeholder="(51) 99999-9999" autocomplete="tel" inputmode="tel">
+                    </div>
+
+                    <div class="campo">
+                        <label for="area">Área de atuação</label>
+                        <select id="area" name="area" required>
+                            <option value="" disabled selected>Selecione</option>
+                            <option value="administrativo">Administrativo</option>
+                            <option value="comercial">Comercial e vendas</option>
+                            <option value="educacao">Educação</option>
+                            <option value="marketing">Marketing e comunicação</option>
+                            <option value="saude">Saúde</option>
+                            <option value="outra">Outra</option>
+                        </select>
+                    </div>
+
+                    <fieldset class="grupo-opcoes">
+                        <legend>Você já usa IA no dia a dia?</legend>
+                        <div class="opcoes">
+                            <label class="opcao"><input type="radio" name="experiencia" value="nunca" required> Nunca usei</label>
+                            <label class="opcao"><input type="radio" name="experiencia" value="as-vezes"> Uso às vezes</label>
+                            <label class="opcao"><input type="radio" name="experiencia" value="frequente"> Uso sempre</label>
+                        </div>
+                    </fieldset>
+
+                    <fieldset class="grupo-opcoes">
+                        <legend>Tipo de assinatura</legend>
+                        <div class="opcoes">
+                            <label class="opcao"><input type="radio" name="assinatura" value="pessoal" required> Pessoal</label>
+                            <label class="opcao"><input type="radio" name="assinatura" value="empresarial"> Empresarial (para gestores)</label>
+                        </div>
+                    </fieldset>
+
+                    <div class="campo">
+                        <label for="mensagem">O que você quer aprender? <span class="opcional">(opcional)</span></label>
+                        <textarea id="mensagem" name="mensagem" rows="4"
+                            placeholder="Conte um pouco sobre as tarefas do seu dia a dia"></textarea>
+                    </div>
+
+                    <div class="aceite">
+                        <input type="checkbox" id="novidades" name="novidades" value="sim" checked>
+                        <label for="novidades">Quero receber novidades sobre o curso por e-mail</label>
+                    </div>
+
+                    <button type="submit" id="btn-enviar">Quero me inscrever</button>
+                </form>
+            </div>
+
+            <div class="coluna coluna-imagem">
+                <img src="img/curso-ia.svg"
+                    width="565"
+                    height="530"
+                    loading="lazy"
+                    alt="Assistente de IA cumprimentando uma pessoa e cuidando de e-mails, planilhas, relatórios e agenda">
+            </div>
+        </section>
+    </main>
+
+    <footer class="rodape">
+        <p>© 2026 IA no Trabalho. Todos os direitos reservados.</p>
+    </footer>
+
+    <script type="module" src="js/main.js"></script>
+</body>
+
+</html>
